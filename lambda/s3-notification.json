@@ -1,0 +1,11 @@
+{
+  "LambdaFunctionConfigurations": [
+    {
+      "Id": "lambda-s3-trigger",
+      "LambdaFunctionArn": "arn:aws:lambda:eu-north-1:269829599793:function:lambda-s3-python",
+      "Events": [
+        "s3:ObjectCreated:*"
+      ]
+    }
+  ]
+}

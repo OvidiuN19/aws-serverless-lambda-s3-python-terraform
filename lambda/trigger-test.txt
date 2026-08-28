@@ -1,0 +1,1 @@
+Hello from automatic S3 trigger
