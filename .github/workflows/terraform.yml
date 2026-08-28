@@ -12,6 +12,10 @@ jobs:
   terraform:
     runs-on: ubuntu-latest
 
+    permissions:
+      id-token: write
+      contents: read
+
     defaults:
       run:
         working-directory: terraform
@@ -22,6 +26,12 @@ jobs:
 
       - name: Setup Terraform
         uses: hashicorp/setup-terraform@v3
+
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::269829599793:role/github-actions-terraform-role
+          aws-region: eu-north-1
 
       - name: Terraform Format Check
         run: terraform fmt -check
