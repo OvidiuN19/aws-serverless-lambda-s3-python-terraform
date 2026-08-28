@@ -4,6 +4,14 @@ terraform {
       source = "hashicorp/aws"
     }
   }
+
+  backend "s3" {
+    bucket = "terraform-state-269829599793-269829599793-eu-north-1-an"
+    key    = "terraform.tfstate"
+    region = "eu-north-1"
+  }
+
+
 }
 
 provider "aws" {

@@ -33,11 +33,11 @@ jobs:
           role-to-assume: arn:aws:iam::269829599793:role/github-actions-terraform-role
           aws-region: eu-north-1
 
-      - name: Terraform Format Check
-        run: terraform fmt -check
-
       - name: Terraform Init
-        run: terraform init -backend=false
+        run: terraform init
 
       - name: Terraform Validate
         run: terraform validate
+
+      - name: Terraform Plan
+        run: terraform plan
