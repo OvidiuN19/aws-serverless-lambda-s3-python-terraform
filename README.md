@@ -8,6 +8,24 @@ The main goal was not only to make the application work, but also to understand 
 
 ---
 
+## Table of Contents
+
+- [Overview](#overview)
+- [Architecture Diagram](#architecture-diagram)
+- [Project Overview](#project-overview)
+- [Project Goals](#project-goals)
+- [Project Summary](#project-summary)
+- [Project Evolution](#project-evolution)
+- [AWS Serverless Components](#aws-serverless-components)
+- [Terraform](#terraform)
+- [GitHub Actions CI/CD](#github-actions-cicd)
+- [Problems Encountered & Resolutions](#problems-encountered--resolutions)
+- [Screenshots](#screenshots)
+- [Cleanup](#cleanup)
+- [Contact](#contact)
+
+---
+
 ## Architecture Diagram
 
 ![Architecture Diagram](screenshots/architecture-diagram.png)
